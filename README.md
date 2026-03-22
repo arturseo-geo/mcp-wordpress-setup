@@ -155,10 +155,26 @@ The WordPress user must have sufficient capabilities for the operations you want
 
 See [mcp.json.example](mcp.json.example) for a ready-to-edit configuration template.
 
-## License
+## Related Repos
 
-MIT — see [LICENSE](LICENSE).
+- [claude-code-skills](https://github.com/arturseo-geo/claude-code-skills) — 12 production-tested Claude Code skills (includes a WordPress skill for content management)
+- [ebook-publishing-skill](https://github.com/arturseo-geo/ebook-publishing-skill) — Standalone ebook publishing skill for Claude Code
+
+## Acknowledgments
+
+This setup guide documents the configuration and workaround for:
+- [`mcp-wordpress`](https://www.npmjs.com/package/mcp-wordpress) by its maintainers — the MCP server package that provides WordPress REST API integration
+- [Model Context Protocol](https://modelcontextprotocol.io/) by Anthropic — the open protocol enabling tool use in AI assistants
+- [WordPress REST API](https://developer.wordpress.org/rest-api/) — the API that powers the integration
+
+The `isMainModule` bug workaround was discovered and documented during production setup on 2026-03-22.
 
 ## Author
 
-[The GEO Lab](https://thegeolab.net)
+Built and maintained by **[Artur Ferreira](https://github.com/arturseo-geo)** @ **[The GEO Lab](https://thegeolab.net)**
+
+[thegeolab.net](https://thegeolab.net) · [@TheGEO_Lab](https://x.com/TheGEO_Lab) · [LinkedIn](https://linkedin.com/in/arturgeo) · [Reddit](https://www.reddit.com/user/Alternative_Teach_74/)
+
+## License
+
+MIT — see [LICENSE](LICENSE).
