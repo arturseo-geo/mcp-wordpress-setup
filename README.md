@@ -1,6 +1,6 @@
 # WordPress MCP Server Setup for Claude Code
 
-> Built by **[Artur Ferreira](https://github.com/arturseo-geo)** · **[thegeolab.net](https://thegeolab.net)** · [𝕏 @TheGEO_Lab](https://x.com/TheGEO_Lab) · [LinkedIn](https://linkedin.com/in/arturgeo) · [Reddit](https://www.reddit.com/user/Alternative_Teach_74/)
+> Built by **[Artur Ferreira](https://github.com/arturseo-geo)** @ **The GEO Lab** · [𝕏 @TheGEO\_Lab](https://x.com/TheGEO_Lab) · [LinkedIn](https://linkedin.com/in/arturgeo) · [Reddit](https://www.reddit.com/user/Alternative_Teach_74/)
 
 ![Licence](https://img.shields.io/badge/licence-MIT-green)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-compatible-blueviolet)
@@ -24,6 +24,7 @@ Includes a **critical workaround** for a bug in `mcp-wordpress` v3.1.13 where th
 - ✅ **Critical bin bug workaround** — why `mcp-wordpress` binary fails silently in v3.1.13 and how to point to `dist/index.js` instead
 - ✅ **Path discovery** — commands to find your Node.js binary and mcp-wordpress install location
 - ✅ **Verification** — how to confirm the MCP server is running
+- ✅ **Production-tested** — patterns used in production at **[thegeolab.net](https://thegeolab.net)**
 
 ## Quick Start
 
